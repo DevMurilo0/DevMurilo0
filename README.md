@@ -6,15 +6,15 @@
 
 # Murilo Gabriel
 
-### Programador Web • Designer de Interfaces
+### Desenvolvedor Front-end • Interfaces Digitais • Backend Java em formação
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=F5F5F5&center=true&vCenter=true&width=760&lines=Desenvolvendo+sites%2C+sistemas+e+interfaces+com+identidade;Foco+em+experi%C3%AAncias+digitais+bonitas+e+funcionais;Construindo+projetos+reais+enquanto+evoluo+na+programa%C3%A7%C3%A3o" alt="Texto animado sobre Murilo Gabriel"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=8BCDD3&center=true&vCenter=true&width=760&lines=Desenvolvimento+web+com+identidade;Explorando+o+backend+com+Java;Construindo+projetos+reais+e+evoluindo+como+dev" alt="Texto animado sobre Murilo Gabriel"/>
 
 <br><br>
 
-[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://murilogabriel.com.br)
-[![Devarity](https://img.shields.io/badge/DEVARITY-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://devarity.com.br)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/murilo_gabriell0/)
+[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-17232C?style=for-the-badge&logo=googlechrome&logoColor=D2E7EB)](https://murilogabriel.com.br)
+[![Devarity](https://img.shields.io/badge/DEVARITY-17232C?style=for-the-badge&logo=vercel&logoColor=D2E7EB)](https://devarity.com.br)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-17232C?style=for-the-badge&logo=instagram&logoColor=D2E7EB)](https://www.instagram.com/murilo_gabriell0/)
 
 </div>
 
@@ -22,17 +22,17 @@
 
 ## Sobre mim
 
-Sou **Murilo Gabriel**, programador focado em desenvolvimento web, design de interfaces e construção de sistemas com identidade própria.
+Sou **Murilo Gabriel**, desenvolvedor front-end com experiência em projetos web reais, design de interfaces e construção de soluções digitais. Tenho grande interesse em **desenvolvimento backend** e atualmente estudo **Java**, buscando compreender a lógica e a arquitetura por trás dos sistemas.
 
 Atualmente estou no **3º ano do Ensino Médio** e construindo minha trajetória para cursar **Sistemas de Informação**. Enquanto isso, desenvolvo projetos autorais, educacionais, institucionais e comerciais — passando pelo planejamento visual, desenvolvimento, publicação e evolução de cada produto.
 
-Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de experiências digitais para negócios e projetos.
+Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de experiências digitais para negócios e projetos. Quero ampliar minha atuação para além das interfaces, conectando o front-end a APIs, bancos de dados e serviços backend.
 
 ```txt
-> foco atual: desenvolvimento web + sistemas
-> gosto de: interfaces com personalidade, clareza e boa experiência
-> estudando: front-end, back-end e arquitetura de projetos
-> próximo passo: Sistemas de Informação
+> atuação       : desenvolvimento front-end
+> interesse     : backend e arquitetura de sistemas
+> estudando     : Java e programação orientada a objetos
+> objetivo      : APIs REST, Spring Boot e Sistemas de Informação
 ```
 
 ---
@@ -58,10 +58,12 @@ Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Devarity</h3>
-      Estúdio digital voltado ao desenvolvimento de websites e sistemas sob medida para negócios, marcas e projetos.
+      <h3>ELO INSTITUCIONAL</h3>
+      Portal de um projeto de extensão da UFRB que conecta universidade, comunidade e território, reunindo ações, publicações, agenda e informações institucionais.
       <br><br>
-      <a href="https://devarity.com.br/">site</a>
+      <a href="https://elo-ufrb.eloprototipo.workers.dev/">site</a> ·
+      <a href="https://github.com/DevMurilo0/ELO.UFRB">repositório</a>
+      <br><sub>HTML · CSS · JavaScript · Cloudflare</sub>
     </td>
     <td width="50%" valign="top">
       <h3>ENEM Planner</h3>
@@ -92,25 +94,46 @@ Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de
 
 ## Tecnologias
 
+### Desenvolvimento e ferramentas
+
 <div align="center">
 
-![HTML](https://img.shields.io/badge/HTML-111111?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-111111?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-111111?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-111111?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/REACT-111111?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/NEXT.JS-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/NODE.JS-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-17232C?style=for-the-badge&logo=html5&logoColor=D2E7EB)
+![CSS](https://img.shields.io/badge/CSS-17232C?style=for-the-badge&logo=css&logoColor=D2E7EB)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-17232C?style=for-the-badge&logo=javascript&logoColor=D2E7EB)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-17232C?style=for-the-badge&logo=typescript&logoColor=D2E7EB)
+![React](https://img.shields.io/badge/REACT-17232C?style=for-the-badge&logo=react&logoColor=D2E7EB)
+![Next.js](https://img.shields.io/badge/NEXT.JS-17232C?style=for-the-badge&logo=nextdotjs&logoColor=D2E7EB)
+![Node.js](https://img.shields.io/badge/NODE.JS-17232C?style=for-the-badge&logo=nodedotjs&logoColor=D2E7EB)
 
-![Firebase](https://img.shields.io/badge/FIREBASE-111111?style=for-the-badge&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/SUPABASE-111111?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=white)
-![Vercel](https://img.shields.io/badge/VERCEL-111111?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/CLOUDFLARE-111111?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Firebase](https://img.shields.io/badge/FIREBASE-17232C?style=for-the-badge&logo=firebase&logoColor=D2E7EB)
+![Supabase](https://img.shields.io/badge/SUPABASE-17232C?style=for-the-badge&logo=supabase&logoColor=D2E7EB)
+![Git](https://img.shields.io/badge/GIT-17232C?style=for-the-badge&logo=git&logoColor=D2E7EB)
+![GitHub](https://img.shields.io/badge/GITHUB-17232C?style=for-the-badge&logo=github&logoColor=D2E7EB)
+![Linux](https://img.shields.io/badge/LINUX-17232C?style=for-the-badge&logo=linux&logoColor=D2E7EB)
+![Vercel](https://img.shields.io/badge/VERCEL-17232C?style=for-the-badge&logo=vercel&logoColor=D2E7EB)
+![Cloudflare](https://img.shields.io/badge/CLOUDFLARE-17232C?style=for-the-badge&logo=cloudflare&logoColor=D2E7EB)
 
 </div>
+
+---
+
+## Backend / Em aprendizado
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/JAVA-17232C?style=for-the-badge&logo=openjdk&logoColor=8BCDD3)
+![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-17232C?style=for-the-badge&logo=intellijidea&logoColor=D2E7EB)
+
+</div>
+
+Meu foco de estudo atual é **Java**, desde fundamentos da linguagem e orientação a objetos até a construção de sistemas backend.
+
+| Etapa | Foco |
+| :--- | :--- |
+| `01 / ATUAL` | Java, lógica de programação e orientação a objetos |
+| `02 / PRÓXIMA` | Coleções, SQL, persistência e fundamentos de APIs |
+| `03 / OBJETIVO` | Spring Boot, APIs REST, testes e arquitetura backend |
 
 ---
 
@@ -132,9 +155,9 @@ Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de
 
 ### Contato
 
-[![Site](https://img.shields.io/badge/SITE-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://murilogabriel.com.br)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/murilo_gabriell0/)
-[![Gmail](https://img.shields.io/badge/GMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:murilogabriel.souza0@gmail.com)
+[![Site](https://img.shields.io/badge/SITE-17232C?style=for-the-badge&logo=googlechrome&logoColor=D2E7EB)](https://murilogabriel.com.br)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-17232C?style=for-the-badge&logo=instagram&logoColor=D2E7EB)](https://www.instagram.com/murilo_gabriell0/)
+[![Gmail](https://img.shields.io/badge/GMAIL-17232C?style=for-the-badge&logo=gmail&logoColor=D2E7EB)](mailto:murilogabriel.souza0@gmail.com)
 
 <br>
 
