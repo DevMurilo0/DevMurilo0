@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="210" viewBox="0 0 1280 210" role="img" aria-labelledby="title">
+  <title id="title">Murilo Gabriel, desenvolvedor web</title>
+  <g fill="#000000" text-anchor="middle">
+    <text x="640" y="91" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="3">MURILO GABRIEL</text>
+    <text x="640" y="132" font-family="Consolas, 'Liberation Mono', monospace" font-size="24">Front-end / Estudando backend com Java</text>
+  </g>
+  <g stroke="#000000" stroke-width="1.5" opacity=".45" fill="none">
+    <path d="M322 157H617 M663 157H958"/>
+    <path d="M636 153L644 161M644 153L636 161"/>
+  </g>
+</svg>
