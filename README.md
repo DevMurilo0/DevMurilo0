@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner-dark.svg" width="100%" alt="Banner do perfil de Murilo Gabriel"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"/>
+  <img src="./assets/banner-dark.svg" width="100%" alt="Murilo Gabriel, desenvolvedor front-end e estudante de backend com Java"/>
+</picture>
 
 <br>
 
@@ -8,13 +12,17 @@
 
 ### Desenvolvedor Front-end • Interfaces Digitais • Backend Java em formação
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=8BCDD3&center=true&vCenter=true&width=760&lines=Desenvolvimento+web+com+identidade;Explorando+o+backend+com+Java;Construindo+projetos+reais+e+evoluindo+como+dev" alt="Texto animado sobre Murilo Gabriel"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=000000&center=true&vCenter=true&width=760&lines=Desenvolvimento+web+com+identidade;Explorando+o+backend+com+Java;Construindo+projetos+reais+e+evoluindo+como+dev"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=FFFFFF&center=true&vCenter=true&width=760&lines=Desenvolvimento+web+com+identidade;Explorando+o+backend+com+Java;Construindo+projetos+reais+e+evoluindo+como+dev"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=700&color=FFFFFF&center=true&vCenter=true&width=760&lines=Desenvolvimento+web+com+identidade;Explorando+o+backend+com+Java;Construindo+projetos+reais+e+evoluindo+como+dev" alt="Texto animado sobre Murilo Gabriel"/>
+</picture>
 
 <br><br>
 
-[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-17232C?style=for-the-badge&logo=googlechrome&logoColor=D2E7EB)](https://murilogabriel.com.br)
-[![Devarity](https://img.shields.io/badge/DEVARITY-17232C?style=for-the-badge&logo=vercel&logoColor=D2E7EB)](https://devarity.com.br)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-17232C?style=for-the-badge&logo=instagram&logoColor=D2E7EB)](https://www.instagram.com/murilo_gabriell0/)
+[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF)](https://murilogabriel.com.br)
+[![Devarity](https://img.shields.io/badge/DEVARITY-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://devarity.com.br)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/murilo_gabriell0/)
 
 </div>
 
@@ -24,7 +32,7 @@
 
 Sou **Murilo Gabriel**, desenvolvedor front-end com experiência em projetos web reais, design de interfaces e construção de soluções digitais. Tenho grande interesse em **desenvolvimento backend** e atualmente estudo **Java**, buscando compreender a lógica e a arquitetura por trás dos sistemas.
 
-Atualmente estou no **3º ano do Ensino Médio** e construindo minha trajetória para cursar **Sistemas de Informação**. Enquanto isso, desenvolvo projetos autorais, educacionais, institucionais e comerciais — passando pelo planejamento visual, desenvolvimento, publicação e evolução de cada produto.
+Atualmente estou no **3º ano do Ensino Médio** e construindo minha trajetória para cursar **Sistemas de Informação**. Enquanto isso, desenvolvo projetos autorais, educacionais, institucionais e comerciais, passando pelo planejamento visual, desenvolvimento, publicação e evolução de cada produto.
 
 Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de experiências digitais para negócios e projetos. Quero ampliar minha atuação para além das interfaces, conectando o front-end a APIs, bancos de dados e serviços backend.
 
@@ -98,21 +106,21 @@ Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de
 
 <div align="center">
 
-![HTML](https://img.shields.io/badge/HTML-17232C?style=for-the-badge&logo=html5&logoColor=D2E7EB)
-![CSS](https://img.shields.io/badge/CSS-17232C?style=for-the-badge&logo=css&logoColor=D2E7EB)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-17232C?style=for-the-badge&logo=javascript&logoColor=D2E7EB)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-17232C?style=for-the-badge&logo=typescript&logoColor=D2E7EB)
-![React](https://img.shields.io/badge/REACT-17232C?style=for-the-badge&logo=react&logoColor=D2E7EB)
-![Next.js](https://img.shields.io/badge/NEXT.JS-17232C?style=for-the-badge&logo=nextdotjs&logoColor=D2E7EB)
-![Node.js](https://img.shields.io/badge/NODE.JS-17232C?style=for-the-badge&logo=nodedotjs&logoColor=D2E7EB)
+![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=FFFFFF)
+![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-000000?style=for-the-badge&logo=typescript&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/REACT-000000?style=for-the-badge&logo=react&logoColor=FFFFFF)
+![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/NODE.JS-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF)
 
-![Firebase](https://img.shields.io/badge/FIREBASE-17232C?style=for-the-badge&logo=firebase&logoColor=D2E7EB)
-![Supabase](https://img.shields.io/badge/SUPABASE-17232C?style=for-the-badge&logo=supabase&logoColor=D2E7EB)
-![Git](https://img.shields.io/badge/GIT-17232C?style=for-the-badge&logo=git&logoColor=D2E7EB)
-![GitHub](https://img.shields.io/badge/GITHUB-17232C?style=for-the-badge&logo=github&logoColor=D2E7EB)
-![Linux](https://img.shields.io/badge/LINUX-17232C?style=for-the-badge&logo=linux&logoColor=D2E7EB)
-![Vercel](https://img.shields.io/badge/VERCEL-17232C?style=for-the-badge&logo=vercel&logoColor=D2E7EB)
-![Cloudflare](https://img.shields.io/badge/CLOUDFLARE-17232C?style=for-the-badge&logo=cloudflare&logoColor=D2E7EB)
+![Firebase](https://img.shields.io/badge/FIREBASE-000000?style=for-the-badge&logo=firebase&logoColor=FFFFFF)
+![Supabase](https://img.shields.io/badge/SUPABASE-000000?style=for-the-badge&logo=supabase&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=FFFFFF)
+![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Linux](https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=FFFFFF)
+![Vercel](https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+![Cloudflare](https://img.shields.io/badge/CLOUDFLARE-000000?style=for-the-badge&logo=cloudflare&logoColor=FFFFFF)
 
 </div>
 
@@ -122,8 +130,8 @@ Também faço parte da **Devarity**, trabalhando com desenvolvimento e design de
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/JAVA-17232C?style=for-the-badge&logo=openjdk&logoColor=8BCDD3)
-![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-17232C?style=for-the-badge&logo=intellijidea&logoColor=D2E7EB)
+![Java](https://img.shields.io/badge/JAVA-000000?style=for-the-badge&logo=openjdk&logoColor=FFFFFF)
+![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=FFFFFF)
 
 </div>
 
@@ -155,9 +163,9 @@ Meu foco de estudo atual é **Java**, desde fundamentos da linguagem e orientaç
 
 ### Contato
 
-[![Site](https://img.shields.io/badge/SITE-17232C?style=for-the-badge&logo=googlechrome&logoColor=D2E7EB)](https://murilogabriel.com.br)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-17232C?style=for-the-badge&logo=instagram&logoColor=D2E7EB)](https://www.instagram.com/murilo_gabriell0/)
-[![Gmail](https://img.shields.io/badge/GMAIL-17232C?style=for-the-badge&logo=gmail&logoColor=D2E7EB)](mailto:murilogabriel.souza0@gmail.com)
+[![Site](https://img.shields.io/badge/SITE-000000?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF)](https://murilogabriel.com.br)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://www.instagram.com/murilo_gabriell0/)
+[![Gmail](https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:murilogabriel.souza0@gmail.com)
 
 <br>
 
