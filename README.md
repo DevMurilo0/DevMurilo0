@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg"/>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"/>
-  <img src="./assets/banner-dark.svg" width="100%" alt="Murilo Gabriel, desenvolvedor front-end e estudante de backend com Java"/>
-</picture>
+<img src="./assets/banner.png" width="100%" alt="Murilo Gabriel, desenvolvimento web e sistemas digitais"/>
 
 <br>
 
